@@ -1,1 +1,0 @@
-(function(){var t,e=document.querySelector(".study > .fig--hero");if(!e)return;function n(){var t=Math.min(0,window.innerHeight-e.offsetHeight);e.style.setProperty("--hero-stick",t+"px")}n(),window.addEventListener("resize",n),t=e.querySelector("img"),t&&!t.complete&&t.addEventListener("load",n)})()

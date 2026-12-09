@@ -12,3 +12,5 @@
 <script src="{{ ($menu | minify | fingerprint).RelPermalink }}"></script>
 {{ $hero := resources.Get "js/hero.js" }}
 <script src="{{ ($hero | minify | fingerprint).RelPermalink }}"></script>
+{{ $lightbox := resources.Get "js/lightbox.js" }}
+<script src="{{ ($lightbox | minify | fingerprint).RelPermalink }}"></script>

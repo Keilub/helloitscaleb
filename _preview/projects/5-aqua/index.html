@@ -859,7 +859,9 @@ html.menu-locked{overflow: hidden}
 .study > .fig--hero ~ .study__intro, .study > .fig--hero ~ .study__body{position: relative;z-index: 1}
 .study > .fig--hero ~ .study__intro{margin-bottom: 0}
 .study > .fig--hero ~ .study__body{display: flow-root;padding-top: 64px;background: var(--background-color)}
-@media (max-width: 576px){.title-index__text{font-size: 29px;line-height: 1.4}}
+.study > .fig--hero ~ .study__body--flush{padding-top: 0}
+.study__body--flush > :first-child{margin-top: 0}
+@media (max-width: 576px){.title-index__text{font-size: 40px;line-height: 1.3}}
 .fig--hero video{display: block;width: 100%;height: auto;background: #000}
 .fig--hero video::-webkit-media-controls{display: none !important}
 .fig--hero video::-webkit-media-controls-start-playback-button{display: none !important}
@@ -883,9 +885,31 @@ html.menu-locked{overflow: hidden}
 .fig--round img, .fig--round video{border-radius: 16px}
 .site-embed__frame{border-radius: 16px;overflow: hidden}
 .site-embed__frame iframe{display: block;width: 100%;height: 560px;border: 0;overflow: hidden}
-.site-embed figcaption a{color: inherit}</style></head><body class="scheme--light"><div class="global-content"><header class="topbar topbar--overlay"><span class="topbar__spacer"></span><a class="topbar__name" href="/">caleb allen</a><nav class="topbar__nav" id="site-menu"><a href="/kind-words/">kind words</a><a href="/about/">about/cv</a></nav><button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button></header><main class="content"><article class="study"><figure class="fig fig--full fig--hero fig--hero-full"><img src="/images/Cover_Aquatic Product Brochure.jpg" alt="The open aquatic product catalog showing lake photography and the Stewards of Water mark." aria-describedby="cover-caption"></figure><section class="study__intro study__intro--dark-text study__intro--photo" style="--intro-bg: #90c0d8"><div class="study__intro-panel"><p class="study__cover-caption" id="cover-caption">Aquatic Product Catalog</p><header class="study__head"><h1 class="study__title">Aquatic Product Catalog</h1><p class="study__lede">A murky product catalog rewritten as a story: from algae frustration to a clear, healthy pond.</p></header><div class="study__brief block__inner--3"><div><p class="block__label">(a)</p><p>The old brochure tried to say everything at once, and readers came away unsure which product was right for them. It was a lot like the murky ponds the products were meant to fix.</p></div><div><p class="block__label">(b)</p><p>We started over with two readers in mind, homeowners and aquatic professionals, and guided each through a three-step story from frustration to a healthy, enjoyable waterbody. Clear language, helpful tables and before-and-after photos did the explaining.</p></div><div><p class="block__label">(c)</p><p>Sales grew in both segments, and SEPRO’s own specialists now use it as a go-to reference. Seeing a catalog become a trusted guide was deeply rewarding.</p></div></div></div></section>
+.site-embed figcaption a{color: inherit}
+img.zoomable{cursor: zoom-in}
+img.zoomable:focus-visible{outline: 2px solid var(--primary-color);outline-offset: 3px}
+html.lightbox-open{overflow: hidden}
+.lightbox{position: fixed;inset: 0;width: 100%;height: 100%;max-width: none;max-height: none;margin: 0;padding: 0;border: 0;background: rgba(10, 10, 10, .96);color: #fff;overflow: hidden}
+.lightbox::backdrop{background: rgba(10, 10, 10, .96)}
+.lightbox[open]{display: flex;align-items: center;justify-content: center}
+.lightbox button{position: absolute;z-index: 2;display: flex;align-items: center;justify-content: center;width: 48px;height: 48px;padding: 0;border: 0;border-radius: 50%;background: rgba(255, 255, 255, .12);color: #fff;cursor: pointer}
+.lightbox button:hover{background: rgba(255, 255, 255, .22)}
+.lightbox button:focus-visible{outline: 2px solid #fff;outline-offset: 2px}
+.lightbox button svg{width: 22px;height: 22px;fill: none;stroke: currentColor;stroke-width: 2;stroke-linecap: round;stroke-linejoin: round}
+.lightbox button[hidden]{display: none}
+.lightbox__close{top: 16px;right: 16px}
+.lightbox__nav{top: 50%;margin-top: -24px}
+.lightbox__nav--prev{left: 16px}
+.lightbox__nav--next{right: 16px}
+.lightbox__fig{display: flex;flex-direction: column;align-items: center;justify-content: center;width: 100%;height: 100%;margin: 0;padding: 72px 80px 56px;box-sizing: border-box}
+@media (max-width: 576px){.lightbox__fig{padding: 72px 8px 64px}}
+.lightbox__img{display: block;max-width: 100%;max-height: 100%;min-height: 0;object-fit: contain;-webkit-user-select: none;user-select: none}
+.lightbox__cap{flex: none;max-width: 60ch;margin: 14px 16px 0;font-family: 'Concourse';font-size: 15px;line-height: 1.4;text-align: center;color: rgba(255, 255, 255, .85)}
+.lightbox__count{position: absolute;bottom: 16px;left: 0;right: 0;margin: 0;font-family: 'Concourse';font-size: 13px;letter-spacing: .08em;text-align: center;color: rgba(255, 255, 255, .7)}
+.lightbox__count[hidden]{display: none}
+@media (max-width: 576px){.lightbox__nav{top: auto;bottom: 10px;margin-top: 0;width: 44px;height: 44px}}</style></head><body class="scheme--light"><div class="global-content"><header class="topbar topbar--overlay"><span class="topbar__spacer"></span><a class="topbar__name" href="/">caleb allen</a><nav class="topbar__nav" id="site-menu"><a href="/kind-words/">kind words</a><a href="/about/">about/cv</a></nav><button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button></header><main class="content"><article class="study"><figure class="fig fig--full fig--hero fig--hero-full"><img src="/images/Cover_Aquatic Product Brochure.jpg" alt="The open aquatic product catalog showing lake photography and the Stewards of Water mark." aria-describedby="cover-caption"></figure><section class="study__intro study__intro--dark-text study__intro--photo" style="--intro-bg: #90c0d8"><div class="study__intro-panel"><p class="study__cover-caption" id="cover-caption">Aquatic Product Catalog</p><header class="study__head"><h1 class="study__title">Aquatic Product Catalog</h1><p class="study__lede">A murky product catalog rewritten as a story: from algae frustration to a clear, healthy pond.</p></header><div class="study__brief block__inner--3"><div><p class="block__label">(a)</p><p>The old brochure tried to say everything at once, and readers came away unsure which product was right for them. It was a lot like the murky ponds the products were meant to fix.</p></div><div><p class="block__label">(b)</p><p>We started over with two readers in mind, homeowners and aquatic professionals, and guided each through a three-step story from frustration to a healthy, enjoyable waterbody. Clear language, helpful tables and before-and-after photos did the explaining.</p></div><div><p class="block__label">(c)</p><p>Sales grew in both segments, and SEPRO’s own specialists now use it as a go-to reference. Seeing a catalog become a trusted guide was deeply rewarding.</p></div></div></div></section>
 
-<div class="study__body"><figure class="fig fig--full"><img src="/images/aquaticproduct.webp" alt="An overview of the catalog’s pages laid out in a grid." loading="lazy"><figcaption>The new catalog.</figcaption></figure>
+<div class="study__body study__body--flush"><figure class="fig fig--full"><img src="/images/aquaticproduct.webp" alt="An overview of the catalog’s pages laid out in a grid." loading="lazy"><figcaption>The new catalog.</figcaption></figure>
 <p>I led the overhaul of SEPRO’s aquatic product brochure. By weaving in a story that speaks to homeowners and aquatic professionals alike, the new catalog simplifies complex information and guides readers from confusion to confidence.</p>
 <p>The old brochure was like a neglected pond: murky and stagnant. It tried to say too much and ended up saying very little. Confusing information overwhelmed potential customers and left them unsure which product fit their needs.</p>
 <figure class="fig gallery fig--wide" style="--cols: 3"><div class="gallery__grid"><img src="/images/oldaqua1.jpg" alt="Cover of the previous catalog, Solutions to Preserve Water, with a lake photo." loading="lazy"><img src="/images/oldaqua2.jpg" alt="A page of the previous catalog crowded with product descriptions and jug photos." loading="lazy"><img src="/images/oldaqua3.jpg" alt="Another dense page of the previous catalog listing products." loading="lazy"></div><figcaption>The previous catalog.</figcaption></figure>
@@ -921,4 +945,4 @@ html.menu-locked{overflow: hidden}
   </div>
 </footer>
 <!-- end footer -->
-</div><script src="/site.js"></script><script src="/topbar.js"></script><script src="/orphans.js"></script><script src="/menu.js"></script><script src="/hero.js"></script></body></html>
+</div><script src="/site.js"></script><script src="/topbar.js"></script><script src="/orphans.js"></script><script src="/menu.js"></script><script src="/hero.js"></script><script src="/lightbox.js"></script></body></html>

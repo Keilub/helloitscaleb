@@ -38,10 +38,9 @@ Both are aquatic professionals who treat waterbodies for algae and weeds and rel
 
 Alongside the personas, I built mood boards to explore the identity visually, pulling imagery and color palettes that fit the audience and the message. Pairing research with creative exploration meant the new brand would do more than look good; it would resonate with the people in the room.
 
-{{< gallery cols="2" caption="Color palette and the Cambria type family." >}}
-/images/STOW-Color.webp | Color palette of cerulean, cinnabar, carrot orange, powder blue, charcoal and eerie black, with photos of a boat, a heron at sunset and a kayaker.
-/images/STOW-Study-01.png | Type specimen for Cambria in regular, bold and italic.
-{{< /gallery >}}
+{{< fig src="/images/STOW-Color.webp" alt="Color palette of cerulean, cinnabar, carrot orange, powder blue, charcoal and eerie black, with photos of a boat, a heron at sunset and a kayaker." caption="The color palette." size="full" >}}
+
+{{< fig src="/images/STOW-Study-01.png" alt="Type specimen for Cambria in regular, bold and italic." caption="The Cambria type family." >}}
 
 The solution balanced brand alignment with the event’s own character. I chose minimal illustrations of lakes and ponds, with bold shapes and vivid color, to create a distinct visual language. They celebrate the results of the work attendees learn to do at the event.
 
@@ -66,7 +65,7 @@ To improve the attendee experience, we built a custom event app on Whova: a one-
 
 {{< fig src="/images/whoova.jpg" alt="Phone screens of the event app on Whova, held in a hand, showing the agenda and event details." caption="The custom event app, built on Whova." size="full" >}}
 
-{{< fig src="/images/stowair.jpg" alt="A large airport screen reading The Stewards of Water Welcome, October 22nd to 25th 2024, as a traveler walks past." caption="A welcome display for arriving attendees." >}}
+{{< fig src="/images/stowair.jpg" alt="A large airport screen reading The Stewards of Water Welcome, October 22nd to 25th 2024, as a traveler walks past." caption="A welcome display for arriving attendees." size="full" >}}
 
 The identity carried through every printed piece too: stickers, collateral and a trifold agenda, all speaking the same visual language.
 

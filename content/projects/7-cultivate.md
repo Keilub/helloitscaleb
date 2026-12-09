@@ -1,7 +1,6 @@
 ---
 title: "Cultivate ’24"
 intro_bg: "#ea2329"   # background behind the title and (a)(b)(c); any hex colour, the text adjusts itself
-end_bg: "#33428C"     # closing band ("by the numbers" and the next study): Marian blue from the color direction; the text adjusts itself
 description: A modern-but-nostalgic trade show booth that turned a $15K design spend into $537K in return.
 index_title: "Cultivate ’24 turned $15K into $537K." # the sentence on the home page
 date: 2024-02-14 08:00:00 -0500
@@ -21,7 +20,7 @@ brief:
 kind_words:                           # quotes about Caleb; shown here and on the kind words page
   - text: "Just wow. This is a new SEPRO. Great booth!"
     by: "Longtime partner in the greenhouse industry"
-stats: # "by the numbers," shown at the very end in the closing band
+stats: # "by the numbers," shown at the very end in the green band
   - value: "$537K+"
     label: "return on an initial design spend of $15K+, including two new distributors"
   - value: "1,100+"
@@ -30,7 +29,7 @@ stats: # "by the numbers," shown at the very end in the closing band
     label: "new signups to the SEPRO Insider newsletter"
 ---
 
-{{< fig src="/images/Cultivate-Color.webp" alt="Color direction: red tulips, pink flowers and a greenhouse, with swatches of red, antique white, marian blue, tyrian purple, plum and argentinian blue." caption="Color direction." >}}
+{{< fig src="/images/Cultivate-Color.webp" alt="Color direction: red tulips, pink flowers and a greenhouse, with swatches of red, antique white, marian blue, tyrian purple, plum and argentinian blue." caption="Color direction." size="full" >}}
 
 I led the design and planning of SEPRO’s booth for Cultivate ’24. The aim was to blend nostalgia with modernity in an inviting space that showed the breadth of SEPRO’s products without overwhelming anyone, and that carried a quiet message of American pride.
 
@@ -58,8 +57,6 @@ Each product had supporting materials people could take with them, and because m
 {{< /gallery >}}
 
 To deepen the engagement, I designed fun, nostalgic memorabilia as takeaways: pennants featuring SEPRO products, eye-catching stickers, and trading cards for each technical specialist, which doubled as their business card for the weekend.
-
-{{< background color="#FFF0DE" >}}
 
 {{< fig src="/images/Card-All.jpg" alt="A scattered pile of trading cards, each featuring a SEPRO team member." caption="All the trading cards." size="full" >}}
 

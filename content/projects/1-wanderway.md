@@ -35,11 +35,11 @@ As the mark took shape, I explored type, playful motifs and symbolic imagery, lo
 
 {{< fig src="/images/Wander-Images-13.png" alt="The Wanderway logo, a golden hiker and the name in serif type, on gold, cream and plum backgrounds." caption="The final mark." size="full" >}}
 
-{{< split src="/images/WanderColor.jpg" alt="Color palette swatches in ember orange, plum, forest green, gold, sky blue, olive and stone, beneath photos of a campfire, bookshelves and classic picture books." caption="The color palette." side="left" >}}
 The palette draws on classic picture books like Maurice Sendak’s *Where the Wild Things Are* and Tomi Ungerer’s *The Three Robbers*. Those timeless stories offer colors full of nostalgia and whimsy that resonate with adults and children alike.
 
 I also looked to places that hold stories, like campfires and libraries.
-{{< /split >}}
+
+{{< fig src="/images/WanderColor.jpg" alt="Color palette swatches in ember orange, plum, forest green, gold, sky blue, olive and stone, beneath photos of a campfire, bookshelves and classic picture books." caption="The color palette." size="full" >}}
 
 The typefaces nod to classic bookmaking traditions with a modern twist. They reflect the craftsmanship and attention to detail of vintage children’s books, so every part of the identity pays homage to the long history of storytelling through pictures.
 
@@ -65,7 +65,7 @@ For me, The Wanderway is more than a brand. It’s a celebration of what storyte
 
 {{< fig src="/images/bookline.jpg" alt="A row of green and plum bookmarks, each printed with a short story about one word, like Love, Rain and Fossil." caption="A set of story bookmarks." size="full" >}}
 
-{{< gallery cols="3" caption="Bookmarks and cards." >}}
+{{< gallery cols="1" size="full" caption="Bookmarks and cards." >}}
 /images/Bookmark-06.jpg | Bookmarks in cream, green and plum scattered across a table, printed with short stories and the website.
 /images/bookmarkscene.jpg | A Wanderway bookmark tucked into a green book titled Stories.
 /images/Cards-03.jpg | Business cards in cream and green scattered on a table, some printed with the word Wandering.

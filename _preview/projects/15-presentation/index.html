@@ -859,7 +859,9 @@ html.menu-locked{overflow: hidden}
 .study > .fig--hero ~ .study__intro, .study > .fig--hero ~ .study__body{position: relative;z-index: 1}
 .study > .fig--hero ~ .study__intro{margin-bottom: 0}
 .study > .fig--hero ~ .study__body{display: flow-root;padding-top: 64px;background: var(--background-color)}
-@media (max-width: 576px){.title-index__text{font-size: 29px;line-height: 1.4}}
+.study > .fig--hero ~ .study__body--flush{padding-top: 0}
+.study__body--flush > :first-child{margin-top: 0}
+@media (max-width: 576px){.title-index__text{font-size: 40px;line-height: 1.3}}
 .fig--hero video{display: block;width: 100%;height: auto;background: #000}
 .fig--hero video::-webkit-media-controls{display: none !important}
 .fig--hero video::-webkit-media-controls-start-playback-button{display: none !important}
@@ -883,9 +885,31 @@ html.menu-locked{overflow: hidden}
 .fig--round img, .fig--round video{border-radius: 16px}
 .site-embed__frame{border-radius: 16px;overflow: hidden}
 .site-embed__frame iframe{display: block;width: 100%;height: 560px;border: 0;overflow: hidden}
-.site-embed figcaption a{color: inherit}</style></head><body class="scheme--light"><div class="global-content"><header class="topbar topbar--overlay"><span class="topbar__spacer"></span><a class="topbar__name" href="/">caleb allen</a><nav class="topbar__nav" id="site-menu"><a href="/kind-words/">kind words</a><a href="/about/">about/cv</a></nav><button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button></header><main class="content"><article class="study"><figure class="fig fig--full fig--hero fig--hero-full"><img src="/images/Presentation_Cover.jpg" alt="A desktop monitor displaying a StriCore Herbicide title slide." aria-describedby="cover-caption"></figure><section class="study__intro study__intro--light-text study__intro--photo" style="--intro-bg: #4e0630"><div class="study__intro-panel"><p class="study__cover-caption" id="cover-caption">Custom Tools for Impact</p><header class="study__head"><h1 class="study__title">Custom Tools for Impact</h1><p class="study__lede">A library of editable, on-brand presentations and PDFs that lets every team pitch like a designer made it.</p></header><div class="study__brief block__inner--3"><div><p class="block__label">(a)</p><p>SEPRO’s sales and technical teams were speaking to very different audiences, and without the right tools they often ended up making their own materials. It cost them time and made the brand feel a little different every time.</p></div><div><p class="block__label">(b)</p><p>I designed a flexible system of editable PowerPoint decks and smart PDFs that anyone could tailor for distributors, customers or internal teams. Carrying over the year’s campaign look tied every presentation back to the bigger story.</p></div><div><p class="block__label">(c)</p><p>There are now fewer one-off design requests, the brand standards are more widely used, and people present with more confidence. Giving colleagues tools that make their work easier is some of the most rewarding design I do.</p></div></div></div></section>
+.site-embed figcaption a{color: inherit}
+img.zoomable{cursor: zoom-in}
+img.zoomable:focus-visible{outline: 2px solid var(--primary-color);outline-offset: 3px}
+html.lightbox-open{overflow: hidden}
+.lightbox{position: fixed;inset: 0;width: 100%;height: 100%;max-width: none;max-height: none;margin: 0;padding: 0;border: 0;background: rgba(10, 10, 10, .96);color: #fff;overflow: hidden}
+.lightbox::backdrop{background: rgba(10, 10, 10, .96)}
+.lightbox[open]{display: flex;align-items: center;justify-content: center}
+.lightbox button{position: absolute;z-index: 2;display: flex;align-items: center;justify-content: center;width: 48px;height: 48px;padding: 0;border: 0;border-radius: 50%;background: rgba(255, 255, 255, .12);color: #fff;cursor: pointer}
+.lightbox button:hover{background: rgba(255, 255, 255, .22)}
+.lightbox button:focus-visible{outline: 2px solid #fff;outline-offset: 2px}
+.lightbox button svg{width: 22px;height: 22px;fill: none;stroke: currentColor;stroke-width: 2;stroke-linecap: round;stroke-linejoin: round}
+.lightbox button[hidden]{display: none}
+.lightbox__close{top: 16px;right: 16px}
+.lightbox__nav{top: 50%;margin-top: -24px}
+.lightbox__nav--prev{left: 16px}
+.lightbox__nav--next{right: 16px}
+.lightbox__fig{display: flex;flex-direction: column;align-items: center;justify-content: center;width: 100%;height: 100%;margin: 0;padding: 72px 80px 56px;box-sizing: border-box}
+@media (max-width: 576px){.lightbox__fig{padding: 72px 8px 64px}}
+.lightbox__img{display: block;max-width: 100%;max-height: 100%;min-height: 0;object-fit: contain;-webkit-user-select: none;user-select: none}
+.lightbox__cap{flex: none;max-width: 60ch;margin: 14px 16px 0;font-family: 'Concourse';font-size: 15px;line-height: 1.4;text-align: center;color: rgba(255, 255, 255, .85)}
+.lightbox__count{position: absolute;bottom: 16px;left: 0;right: 0;margin: 0;font-family: 'Concourse';font-size: 13px;letter-spacing: .08em;text-align: center;color: rgba(255, 255, 255, .7)}
+.lightbox__count[hidden]{display: none}
+@media (max-width: 576px){.lightbox__nav{top: auto;bottom: 10px;margin-top: 0;width: 44px;height: 44px}}</style></head><body class="scheme--light"><div class="global-content"><header class="topbar topbar--overlay"><span class="topbar__spacer"></span><a class="topbar__name" href="/">caleb allen</a><nav class="topbar__nav" id="site-menu"><a href="/kind-words/">kind words</a><a href="/about/">about/cv</a></nav><button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button></header><main class="content"><article class="study"><figure class="fig fig--full fig--hero fig--hero-full"><img src="/images/Presentation_Cover.jpg" alt="A desktop monitor displaying a StriCore Herbicide title slide." aria-describedby="cover-caption"></figure><section class="study__intro study__intro--light-text study__intro--photo" style="--intro-bg: #4e0630"><div class="study__intro-panel"><p class="study__cover-caption" id="cover-caption">Custom Tools for Impact</p><header class="study__head"><h1 class="study__title">Custom Tools for Impact</h1><p class="study__lede">A library of editable, on-brand presentations and PDFs that lets every team pitch like a designer made it.</p></header><div class="study__brief block__inner--3"><div><p class="block__label">(a)</p><p>SEPRO’s sales and technical teams were speaking to very different audiences, and without the right tools they often ended up making their own materials. It cost them time and made the brand feel a little different every time.</p></div><div><p class="block__label">(b)</p><p>I designed a flexible system of editable PowerPoint decks and smart PDFs that anyone could tailor for distributors, customers or internal teams. Carrying over the year’s campaign look tied every presentation back to the bigger story.</p></div><div><p class="block__label">(c)</p><p>There are now fewer one-off design requests, the brand standards are more widely used, and people present with more confidence. Giving colleagues tools that make their work easier is some of the most rewarding design I do.</p></div></div></div></section>
 
-<div class="study__body"><figure class="fig fig--full"><img src="/images/Presentation_FullPage.webp" alt="A spread of presentation slides and PDFs in SEPRO’s campaign style." loading="lazy"><figcaption>The presentation and PDF system.</figcaption></figure>
+<div class="study__body study__body--flush"><figure class="fig fig--full"><img src="/images/Presentation_FullPage.webp" alt="A spread of presentation slides and PDFs in SEPRO’s campaign style." loading="lazy"><figcaption>The presentation and PDF system.</figcaption></figure>
 <p>I led the design and development of a flexible, on-brand system of editable presentations and PDFs, turning scattered collateral into smart tools that save time, elevate communication and keep the story consistent. The work sat right between sales and technical needs, so the design had to work as hard as the people using it.</p>
 <p>SEPRO’s teams needed versatile presentation and PDF assets that could support both technical specialists and leadership. Each piece had to be easy to customize for very different audiences (distributors, end users, internal teams) while staying tightly aligned with brand guidelines.</p>
 <p>The resources they had lacked flexibility and often didn’t reflect the polished, professional image the company wanted to project. The goal was editable, user-friendly PDFs and PowerPoint decks that would strengthen live webinars, pitches and training, with a visual identity tied to our broader marketing.</p>
@@ -919,4 +943,4 @@ html.menu-locked{overflow: hidden}
   </div>
 </footer>
 <!-- end footer -->
-</div><script src="/site.js"></script><script src="/topbar.js"></script><script src="/orphans.js"></script><script src="/menu.js"></script><script src="/hero.js"></script></body></html>
+</div><script src="/site.js"></script><script src="/topbar.js"></script><script src="/orphans.js"></script><script src="/menu.js"></script><script src="/hero.js"></script><script src="/lightbox.js"></script></body></html>

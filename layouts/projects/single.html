@@ -58,7 +58,9 @@
 
   {{/* A {{< background >}} in the story recolours the page from that point down (see layouts/shortcodes/background.html) */}}
   {{ $shift := in .Content "study-shift" }}
-  <div class="study__body{{ if $shift }} study__body--shift{{ end }}">
+  {{/* When the story opens with a full-width image, it meets the colour panel with no white gap */}}
+  {{ $flush := findRE `^\s*<figure class="fig (gallery )?fig--full` .Content 1 }}
+  <div class="study__body{{ if $shift }} study__body--shift{{ end }}{{ if $flush }} study__body--flush{{ end }}">
     {{ .Content }}
   </div>
 
