@@ -1,0 +1,14 @@
+{{/* A full-width color block that breaks up the text.
+     {{< block color="green" cols="2" label="the result" >}}
+     Markdown text here.
+     {{< /block >}}
+     color: none (default, no box) | gray (#ededed) | black | green — use colors sparingly
+     cols: 1 (default) or 2 (text flows in two columns)  */}}
+{{ $color := .Get "color" | default "none" }}
+{{ $cols := .Get "cols" | default "1" }}
+<section class="block block--{{ $color }}">
+  <div class="block__inner block__inner--{{ $cols }}">
+    {{ with .Get "label" }}<p class="block__label">{{ . }}</p>{{ end }}
+    <div class="block__text">{{ .Page.RenderString (dict "display" "block") (trim .Inner "\n") }}</div>
+  </div>
+</section>

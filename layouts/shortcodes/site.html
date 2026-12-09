@@ -1,0 +1,13 @@
+{{/* A live website the reader can use right on the page, as a numbered figure.
+     {{< site url="https://findmyspecialist.site/divisions/water/?embed=1&theme=dark" title="What it is" caption="What to try" >}}
+     For Find My Specialist maps, add ?embed=1 (and &theme=dark or light): the map then hides its menu and reports
+     its own height, and the frame grows to fit it, so it never scrolls inside (assets/js/hero.js does the resizing).
+     link="..." sets the "Open it in a new tab" address (default: the same page without the embed settings). */}}
+{{ $url := .Get "url" }}
+{{ $link := .Get "link" | default (index (split $url "?") 0) }}
+<figure class="fig fig--wide fig--round site-embed">
+  <div class="site-embed__frame">
+    <iframe src="{{ $url }}" title="{{ .Get "title" | default "Live website" }}" loading="lazy" scrolling="no" referrerpolicy="strict-origin-when-cross-origin" allow="geolocation; clipboard-write; web-share"></iframe>
+  </div>
+  <figcaption>{{ .Get "caption" | markdownify }} <a href="{{ $link }}" target="_blank" rel="noopener">Open it in a new tab</a></figcaption>
+</figure>

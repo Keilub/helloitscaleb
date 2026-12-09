@@ -1,0 +1,9 @@
+{{/* A set of rounded tags, one per line inside.
+     {{< chips >}}
+     Branding
+     Figma
+     {{< /chips >}}  */}}
+<ul class="chips">
+  {{ range split (trim .Inner " \n\r\t") "\n" }}{{ $c := trim . " \r\t" }}{{ if $c }}
+  <li>{{ $c }}</li>{{ end }}{{ end }}
+</ul>

@@ -1,88 +1,88 @@
 ---
-title: beyond pressing play
-description: Led design of EarWorm Podcast app focusing on accessibility and experience for users.
-date: 2023-02-11 08:01:35 +0300
-image: '/images/iOSappdock.png'
+title: "Beyond Pressing Play"
+intro_bg: "#ea862b"   # background behind the title and (a)(b)(c); any hex colour, the text adjusts itself
+description: EarWorm, an accessible podcast app with a mascot you can switch off, designed from a 1,000-person survey.
+index_title: "EarWorm goes beyond pressing play." # the sentence on the home page
+date: 2024-02-04 08:00:00 -0500
+image: '/images/podwide-02.jpg'
+cover_caption: "Early screens, from wireframe to interface."
+share_image: /images/share/11-play.jpg   # link-preview picture (1200 x 630)
+image_alt: "Early EarWorm screens laid out in a cluster, from gray wireframes to orange-accented designs."
+cover_full: true # show the whole cover, uncropped (false crops it to fit)
+client: Personal project
+role: UX research & UI design
+discipline: Product & UI
+brief:
+  challenge: "Podcasts should be easy to enjoy, yet most apps made setup a chore, asked for constant attention and too often left accessibility as an afterthought. I wanted to design something that welcomed every listener, not just the ones who find technology easy."
+  approach: "I began by listening, building four personas and surveying more than 1,000 people about how they really listen. Their answers shaped the sketches, then the wireframes, and finally a full interface with a playful earworm mascot that people can choose to turn on or off."
+  outcome: "EarWorm grew into a full-featured app concept and became the foundation of a pitch to potential investors. Most of all, it showed me how designing for accessibility makes an experience better for everyone."
+stats: # "by the numbers," shown at the very end in the green band
+  - value: "1,000+"
+    label: "podcast listeners answered the survey"
+  - value: "4"
+    label: "user personas that guided every design decision"
+  - value: "2022"
+    label: "the year I designed features that many of today’s top-rated podcast apps have since added"
 ---
 
->“accessible design is good design — it benefits people who don’t have disabilities as well as people who do. Accessibility is all about removing barriers and providing the benefits of technology for everyone.”<br>
-<br>
-— Steve Ballmer
+{{< fig src="/images/podwide-01.jpg" alt="The EarWorm app icon shown in Android and iOS icon shapes, on an iPhone home screen and on a Mac dock." caption="The app icon on Android, iOS and Mac." >}}
 
-It began with a vision for the ‘perfect’ podcast application, translating sketches and ideas into wireframes and digital designs that led to a full-featured and user-friendly podcasting app, Ear Worm Podcast. This quickly became the basis of a comprehensive pitch to potential investors.
+It began with a vision for the “perfect” podcast app. I led the UI design and the user research, creating and running the surveys, and translated sketches and ideas into wireframes and digital designs for a full-featured, user-friendly app: EarWorm Podcast. It quickly became the basis of a comprehensive pitch to potential investors.
 
-##### the challenge
-## Accessibility Design
+{{< block >}}
+> Accessible design is good design. It benefits people who don’t have disabilities as well as people who do. Accessibility is all about removing barriers and providing the benefits of technology for everyone.
+>
+> Steve Ballmer
+{{< /block >}}
 
-I searched for a podcasting app that offered a range of features, is easy to use, and requires minimal effort to subscribe to your favorite podcasts. Too many apps have complicated setup processes, rely on frequent user engagement to keep going, and lack a modern accessible design. I wanted an app that would be ready to go when it was filled with podcasts and required minimal interaction every time I wanted to listen. From my research, the major challenges I faced in designing this app were:
-1. Overly Complex Setup: Many podcast apps have cumbersome setup processes that deter users from getting started quickly.
-2. High Maintenance Design:  Some apps require constant user interaction to maintain functionality, which can be frustrating for listeners who simply want to enjoy their podcasts.
-3. Outdated Design: Outdated interfaces lack accessibility and make it difficult for users to navigate and find what they're looking for.
+I went looking for a podcast app with a full set of features that was easy to use and made subscribing to favorite shows effortless. Too many apps have complicated setup, depend on frequent attention to keep working and lack a modern, accessible design. I wanted an app that’s ready to go once it’s filled with podcasts, and asks for almost nothing each time you want to listen.
 
-##### discovery
-## What Does An 'App' Mean to You?
+My research kept pointing to the same three frustrations. Setup was often so complex it put people off before they started. Many apps demanded constant attention just to keep working, which frustrates listeners who simply want to listen. And dated interfaces made things hard to find, especially for anyone who relies on accessibility features.
 
-The discovery phase was a quick, high-intensity effort that allowed me to define what the design and features would be by reviewing the competitor landscape and understanding our user's needs, behaviors, and pain points. 
+Discovery was a quick, high-intensity effort: reviewing the competitive landscape and understanding listeners’ needs, behaviors and pain points to define the design and features.
 
-Starting by crafting user personas, allowed me to strategize where to prioritize in the early stages of design. Using these personas constantly throughout the project guided design decisions, and priorities, and led an empathy-focused design language throughout the project. Sarah, a college student from a rural area, seeks a user-friendly interface with genre-based recommendations and social sharing features to help her explore and discuss various podcast genres. Emily, a marketing manager in an urban setting, values easy navigation, offline listening, and personalized recommendations for managing podcasts during her data-limited commute. Alex, a tech enthusiast and software developer, is looking for an app with seamless integration across devices, in-depth discussions, and notifications for new episodes from his favorite tech channels. Lastly, Chris, a disability rights advocate who is blind, requires robust accessibility features such as screen reader compatibility, high contrast options, and intuitive navigation to ensure an inclusive and user-friendly experience.
+I started by writing user personas, which helped me decide where to focus first. I returned to them throughout the project to guide decisions and priorities, and they kept the design language grounded in empathy.
 
-![Photo](/images/podwide-02.jpg#wide)
-![Photo](/images/podwide-01.jpg#wide)
+Sarah is a college student from a rural area who wants a friendly interface, genre-based recommendations and easy sharing so she can explore and talk about new shows. Emily, a marketing manager in the city, values easy navigation, offline listening and personal recommendations for a commute on a limited data plan. Alex, a software developer, wants everything synced across his devices and a heads-up when his favorite tech shows post new episodes. And Chris, a disability rights advocate who is blind, needs robust accessibility: screen reader support, high-contrast options and navigation he can predict.
 
-To gain a deeper understanding of how users interact with podcast apps, I conducted a user research survey targeting podcast users, over 1,000 individuals responded, offering valuable insights into their podcast listening habits. Interestingly, the survey revealed that Apple Podcasts and PocketCasts were the two most used apps. While most users expressed general satisfaction with their current experience, some key desires emerged. Auto ad skip/block functionality was a top request, alongside improvements in search functionality and user customization options. These findings suggest that while users are content with the core functionalities, there's room for improvement in specific areas. By delving into these user insights, we can identify ways to enhance the podcast listening experience, addressing frustrations with ads and search limitations while offering more personalized features that cater to the evolving needs of listeners.
+{{< fig src="/images/iOSappdock.jpg" alt="The orange EarWorm app icon sitting in an iPhone dock beside Messages and FaceTime." caption="The EarWorm icon at home in the dock." size="full" >}}
 
-##### the process
-Translating sketches and ideas into wireframes and digital designs marked a critical step in developing the Ear Worm Podcast. The emphasis was on creating a visually appealing and intuitive interface that enhances usability and accessibility. Key features included seamless navigation, personalized recommendations, and offline listening capabilities—catering to users like Emily, the commuter listener, and Alex, the tech enthusiast seeking integration with their devices.
+To understand how people really use podcast apps, I ran a survey of podcast listeners, and more than 1,000 people responded. Apple Podcasts and Pocket Casts were the most used. Most people were generally satisfied, but clear wishes emerged: automatic ad skipping, better search and more ways to customize.
 
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/eargif.gif loading="lazy">
-  </div>
-</div>
+Those findings told me the core experience didn’t need reinventing. The opportunity was in fixing frustrations with ads and search, and offering more personal features as listeners’ needs evolve.
 
-To enhance the user experience and create a memorable brand identity for the Ear Worm Podcast app, a unique worm-like character was introduced, inspired by the concept of an "earworm"—the persistent sensation of having a catchy tune or lyric stuck in one's head. This character draws design elements from popular Tamagotchi-style games and Carrot Weather's whimsical avatars, adding a playful and engaging touch to the app. The worm character serves as the app's mascot, offering a face for the onboarding process and adding a layer of charm that differentiates Ear Worm Podcast from other podcast apps. This addition not only provides users with a fun and interactive element but also reinforces the app's brand identity. Importantly, the character is designed with user flexibility in mind; those who prefer a more streamlined experience can easily disable the worm feature, ensuring that the app remains versatile and accessible to all users. This thoughtful integration of character design helps transform the Ear Worm Podcast from a mere utility into an engaging and personalized experience, catering to both those who enjoy playful interactions and those who seek a straightforward listening platform.
+{{< split src="/images/eargif.gif" alt="Animation of the pixel-art earworm mascot, an orange outlined worm on a light background." caption="The earworm, animated." side="right" >}}
+Turning sketches into wireframes and then digital designs was the critical step. The focus was a visually appealing, intuitive interface that puts usability and accessibility first.
 
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/earnowplay.png loading="lazy">
-    <img src= /images/earwormwelcome.gif loading="lazy">
-    <img src= /images/earquest.png loading="lazy">
-  </div>
-</div>
+Key features included seamless navigation, personal recommendations and offline listening, designed with people like Emily the commuter and Alex the tech enthusiast in mind.
+{{< /split >}}
 
-The culmination of these efforts resulted in a full-featured podcasting app poised for a comprehensive pitch to potential investors. Highlighting its user-centric design, robust accessibility features, and alignment with identified market needs, the pitch aimed to secure support for scaling the app's reach and impact.
+To give the app a memorable identity, I created a little worm character, named for the “earworm,” that song you can’t get out of your head. It draws on Tamagotchi-style games and Carrot Weather’s whimsical avatars, and it serves as the app’s mascot, giving onboarding a friendly face and setting EarWorm apart from other podcast apps.
 
+Just as important, it’s optional. Listeners who prefer a streamlined experience can switch the worm off, so the app stays versatile and accessible for everyone, whether they enjoy a playful touch or just want to listen.
 
-##### in result
-## Shaping the Future of Podcast Listening
+{{< gallery cols="3" caption="The earworm in the app." >}}
+/images/earnowplay.png | Now-playing screen with the pixel earworm above playback controls.
+/images/earwormwelcome.gif | Animated welcome screen where the earworm says it will hide in settings if you need it.
+/images/earquest.png | Quest screen where the earworm asks for help finding its lost headphones.
+{{< /gallery >}}
 
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/new1.png loading="lazy">
-    <img src= /images/new2.png loading="lazy">
-    <img src= /images/new3.png loading="lazy">
-    <img src= /images/pod.png loading="lazy">
-    <img src= /images/moreinfo.png loading="lazy">
-    <img src= /images/podedit.png loading="lazy">
-    <img src= /images/edit.png loading="lazy">
-    <img src= /images/seasons.png loading="lazy">
-    <img src= /images/resume.png loading="lazy">
-    <img src= /images/landing.png loading="lazy">
-    <img src= /images/playing.png loading="lazy">
-    <img src= /images/playleft.png loading="lazy">
-    <img src= /images/playright.png loading="lazy">
-    <img src= /images/chapter.png loading="lazy">
-    <img src= /images/share.png loading="lazy">
-  </div>
-</div>
+The result is a full-featured app ready for an investor pitch, highlighting its user-centered design, robust accessibility features and fit with real market needs. EarWorm represents a commitment to listener satisfaction and inclusivity, built on personas, real research and iterative design. Ongoing feedback would keep it improving from here.
 
-Ear Worm Podcast represents more than just a technological solution; it embodies a commitment to user satisfaction and inclusivity in podcasting. By leveraging insights from user personas, extensive research, and iterative design processes, the app promises to redefine how listeners engage with their favorite content. Moving forward, ongoing user feedback and technological advancements will continue to drive enhancements, ensuring Ear Worm Podcast will remain at the forefront of accessible and enjoyable podcast experiences.
-
-
----
-
-##### continue to next case study
-I led the development of a 60-second animated explainer video designed to educate and inform key stakeholders affected by Florida’s SB 7040. From persona-driven scripting and storyboarding to animation and voiceover direction, this case study shows how we transformed complex regulatory content into a clear, engaging, and action-driving resource, with real results and measurable audience impact.
-
-<a href="https://keilub.com/projects/12-florida/">florida department of environmental protection</a>
-
+{{< gallery cols="5" size="full" caption="Final screens." >}}
+/images/new1.png | Sign-up screen with fields for email and password and a Create Account button.
+/images/new2.png | Welcome screen with I’m New and Sign In buttons and a no-thank-you option.
+/images/new3.png | Empty library screen with the earworm and buttons to add or import a podcast, accessibility and settings.
+/images/pod.jpg | Podcast page for Creative Pep Talk with Subscribe and Binge buttons and a list of episodes.
+/images/moreinfo.jpg | Podcast page with the show description expanded.
+/images/podedit.jpg | Podcast page in edit mode, ready to change subscription options.
+/images/edit.jpg | Podcast settings for sort order, new-episode notifications, episode limit and skipping intros.
+/images/seasons.jpg | Podcast page with a season picker open, listing seasons one through four.
+/images/resume.jpg | Show page with Resume and Up Next sections listing episodes.
+/images/landing.png | Home screen titled Ready to Binge with a Discover button and a Listen Now queue.
+/images/playing.png | Now-playing screen with show artwork, a large pause button, skip controls and a progress bar.
+/images/playleft.png | Now-playing settings panel with playback speed and options to enhance audio, skip silence and pause smartly.
+/images/playright.png | Now-playing information panel with the episode title, date, description and sponsor.
+/images/chapter.png | Chapter select list showing each chapter’s title and length.
+/images/share.jpg | Share sheet with AirDrop, contacts, app icons and a copy-link option.
+{{< /gallery >}}

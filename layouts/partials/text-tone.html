@@ -1,0 +1,27 @@
+{{/* Given a background colour as hex ("#ebebeb", "#5A7D71" or "#ccc"), returns "dark" when dark text reads
+     best on it and "light" when white text does, using the WCAG contrast formula. Worked out when the site
+     builds, so pages never flicker. Usage: {{ $tone := partial "text-tone.html" "#ebebeb" }} */}}
+{{ $hex := lower (strings.TrimPrefix "#" (trim . " ")) }}
+{{ if eq (len $hex) 3 }}
+  {{ $hex = printf "%s%s%s%s%s%s" (substr $hex 0 1) (substr $hex 0 1) (substr $hex 1 1) (substr $hex 1 1) (substr $hex 2 1) (substr $hex 2 1) }}
+{{ end }}
+{{ $digits := dict "0" 0 "1" 1 "2" 2 "3" 3 "4" 4 "5" 5 "6" 6 "7" 7 "8" 8 "9" 9 "a" 10 "b" 11 "c" 12 "d" 13 "e" 14 "f" 15 }}
+{{ $weights := slice 0.2126 0.7152 0.0722 }}
+{{ $lum := 0.0 }}
+{{ $ok := eq (len $hex) 6 }}
+{{ if $ok }}
+  {{ range $i, $w := $weights }}
+    {{ $hi := index $digits (substr $hex (mul $i 2) 1) }}
+    {{ $lo := index $digits (substr $hex (add (mul $i 2) 1) 1) }}
+    {{ $c := div (float (add (mul (int $hi) 16) (int $lo))) 255.0 }}
+    {{ $lin := div $c 12.92 }}
+    {{ if gt $c 0.03928 }}{{ $lin = math.Pow (div (add $c 0.055) 1.055) 2.4 }}{{ end }}
+    {{ $lum = add $lum (mul $w $lin) }}
+  {{ end }}
+{{ end }}
+{{ $vsWhite := div 1.05 (add $lum 0.05) }}
+{{/* compare against the actual dark text colour, #111 (relative luminance 0.0056) */}}
+{{ $vsDark := div (add $lum 0.05) 0.0556 }}
+{{ $tone := "dark" }}
+{{ if and $ok (gt $vsWhite $vsDark) }}{{ $tone = "light" }}{{ end }}
+{{ return $tone }}

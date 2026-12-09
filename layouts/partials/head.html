@@ -2,25 +2,36 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
+  {{/* No favicon: this empty icon stops browsers from looking for one */}}
+  <link rel="icon" href="data:,">
 
   <title>{{ if not .IsHome }}{{ .Title }}{{ .Params.name }} | {{ end }}{{ .Site.Title }}</title>
-  <meta name="description" content="{{if .IsHome }}{{ .Site.Params.description }}{{else}}{{ .Description }}{{end}}">
+  <meta name="description" content="{{ if or .IsHome (not .Description) }}{{ .Site.Params.description }}{{ else }}{{ .Description }}{{ end }}">
 
   {{ with .OutputFormats.Get "rss" -}}
   {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
   {{ end }}
 
-  <!-- Twitter Card -->
+  {{/* Link previews (LinkedIn, Slack, iMessage, Facebook, X): title, description and a 1200 x 630 picture.
+       Case studies use their own share_image; every other page uses the site card. */}}
+  {{ $title := cond .IsHome .Site.Title (printf "%s | %s" .Title .Site.Title) }}
+  {{ $desc := .Site.Params.description }}
+  {{ if and (not .IsHome) .Description }}{{ $desc = .Description }}{{ end }}
+  {{ $img := .Params.share_image | default "/images/share/site.jpg" }}
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "projects") }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:image" content="{{ $img | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ with .Params.image_alt }}{{ . }}{{ else }}{{ $title }}{{ end }}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}">
-  <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
-  {{ if .IsHome}}<meta name="twitter:image" content="{{ .Site.Params.hero.hero__image | absURL }}">{{ else }}<meta name="twitter:image" content="{{ .Params.Image | absURL }}">{{ end }}
-
-  <!-- Facebook OpenGraph -->
-  <meta property="og:title" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}">
-  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
-  {{ if .IsHome}}<meta property="og:image" content="{{ .Site.Params.hero.hero__image | absURL }}">{{ else }}<meta property="og:image" content="{{ .Params.Image | absURL }}">{{ end }}
+  <meta name="twitter:title" content="{{ $title }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $img | absURL }}">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.gstatic.com">

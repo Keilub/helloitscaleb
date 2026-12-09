@@ -1,18 +1,20 @@
 {{ define "main" }}
-
-<!-- begin page -->
-<div class="container">
-  <div class="row">
-    <div class="col col-12">
-      <div class="error">
-        <h2 class="error__title">404</h2>
-        <p class="error__text">Woops... looks like we can't find that page.</p>
-        <p><a href="/" class="button">Back to the blog</a></p>
-        <hr>
-      </div>
-    </div>
+{{/* Page not found: built like the About page, one light statement and a quiet column of ways back. */}}
+<article class="about-simple not-found">
+  <div class="about-simple__statement">
+    <p>This page seems to have <strong>wandered off</strong>.</p>
+    <p>It may have moved, or the link may be a little off. The <a href="/">work</a> is still right where you left it.</p>
   </div>
-</div>
-<!-- end page -->
 
+  <aside class="about-simple__side">
+    <section>
+      <h2>Find your way back</h2>
+      <ul>
+        <li><a href="/">All work</a></li>
+        <li><a href="/kind-words/">Kind words</a></li>
+        <li><a href="/about/">About</a></li>
+      </ul>
+    </section>
+  </aside>
+</article>
 {{ end }}

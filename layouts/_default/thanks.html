@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="contact-page">
+  <header class="study__head">
+    <h1 class="study__title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="study__lede">{{ . }}</p>{{ end }}
+    <p class="thanks__back"><a href="/">Back to the work →</a></p>
+  </header>
+</article>
+{{ end }}

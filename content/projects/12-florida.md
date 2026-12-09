@@ -1,60 +1,56 @@
 ---
-title: florida department of environmental protection
-description: Led design and creation of animated video for a Stormwater Management Solution in Florida.
-date: 2023-01-11 08:01:35 +0300
-image: '/images/FDEP.png'
----
-![Photo](/images/Sox-06.png#wide)
-
-##### the brief
-## Motion Graphics
-I developed a 60-second educational video to promote SePRO's Stormwater Management Solution, aimed at informing a specific audience affected by Florida's SB 7040, the Statewide Stormwater Rule Ratification Bill. The video targets those who need to comply with the new regulations, including municipalities, construction companies, environmental consultants, and the general public.
-
-To tailor the content effectively, we created a single user persona representing the key stakeholders affected by the bill. This persona helped guide the video's focus and ensure that the information was relevant and engaging for the intended audience.
-
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/Sox-07.png loading="lazy">
-  </div>
-</div>
-
-##### the process
-## Engaging with Video
-In terms of design, we utilized slightly saturated pastel colors to create a friendly and approachable tone. This choice was intended to make the video more engaging while maintaining a professional appearance. The visual style featured bold, minimalistic vector shapes that allowed us to keep the content simple and focused. This approach emphasized the process of the product and the story being told, avoiding unnecessary complexity and ensuring clarity.
-
-![Photo](/images/Sox-01.png#wide)
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/Sox-05.png loading="lazy">
-    <img src= /images/Sox-04.png loading="lazy">
-  </div>
-  <em>Vector assests that were then utilized when creating the video in Adobe After Effects.</em>
-</div>
-
-To make the video engaging, animations were used to illustrate stormwater issues and how the product helps. Clear narration explained the key points, and background music kept viewers interested. Text overlays emphasized important details, while the design featured FDEP’s branding and clear visuals.
-
-![Photo](/images/Sox-03.png#wide)
-<em>A vector mockup for the installation of the product.</em>
-
-The script was written to clarify how SePRO’s product meets SB 7040’s requirements. Storyboarding ensured that each part of the video effectively communicated its message. Animations and infographics were created to present information clearly. A professional voiceover artist recorded the script, and music and sound effects were chosen to enhance the educational tone.
-
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/Sox-02.png loading="lazy">
-  </div>
-</div>
-
-##### the result
-The video successfully explained the product’s role in complying with SB 7040 and provided practical guidance on its integration. It garnered over 12,000 views and led to a 20% increase in inquiries about the product. Positive feedback highlighted the video’s clarity and relevance.
-
-In summary, the 60-second video effectively educated users about SePRO’s stormwater management product and its connection to SB 7040. Through clear explanations and engaging visuals, it helped users understand how to comply with the new regulations and improve their stormwater management practices.
-
-{{< youtube id="-bHI0-qgkEo" autoplay="true" color="white" yt_start="12" yt_end="24">}}
-
-
+title: "Florida Department of Environmental Protection"
+intro_bg: "#5A7D71"   # background behind the title and (a)(b)(c); any hex colour, the text adjusts itself
+description: A 60-second animated explainer that turned new Florida stormwater regulations into a clear next step.
+index_title: "Florida’s stormwater rules, explained in 60 seconds." # the sentence on the home page
+date: 2024-02-03 08:00:00 -0500
+image: '/images/FDEP.jpg'
+share_image: /images/share/12-florida.jpg   # link-preview picture (1200 x 630)
+image_alt: "The circular seal of the Florida Department of Environmental Protection, with a sun, tree and water."
+cover_full: true # show the whole cover, uncropped (false crops it to fit)
+client: SEPRO · Florida DEP
+role: Designer & animator
+discipline: Motion
+brief:
+  challenge: "Florida’s SB 7040 changed the state’s stormwater rules, and the people affected, from municipalities to everyday residents, suddenly had to understand regulations that weren’t written with them in mind. The message had to be accurate without feeling overwhelming."
+  approach: "I focused on one persona so the story could speak clearly to a real person, then wrote a tight script and storyboard around their needs. Friendly pastel vector animation and a professional voiceover turned dense regulatory language into something calm and approachable."
+  outcome: "The 60-second explainer has been viewed more than 12,000 times, and product inquiries rose 20%. It was a good reminder that clarity and kindness can make even complex rules feel manageable."
+stats: # "by the numbers," shown at the very end in the green band
+  - value: "12K+"
+    label: "video views"
+  - value: "+20%"
+    label: "product inquiries"
 ---
 
-##### continue to next case study
-In crafting The Wanderway’s brand identity, I aimed to capture the essence of exploration and storytelling that defines classic picture books. By blending nostalgic colors, whimsical typography, and symbolic imagery, I created a visual experience that invites all ages to embark on a magical journey through the world of stories.
+{{< fig src="/images/Sox-06.jpg" alt="Illustrated Florida neighborhood of colorful houses, palm trees, a road and water, under the line Join Us in Protecting, Preserving and Restoring Our Water." caption="Key frame from the video." size="full" >}}
 
-<a href="https://keilub.com/projects/1-wanderway/">the wanderway brand creation</a>
+I led the design and creation of a 60-second animated explainer to educate the people affected by Florida’s SB 7040, the Statewide Stormwater Rule Ratification Bill. From persona-driven scripting and storyboarding to animation and voiceover direction, the work turned complex regulatory content into something clear, engaging and actionable.
+
+The video promotes SEPRO’s stormwater management solution to the audience that has to comply with the new rules: municipalities, construction companies, environmental consultants and the general public.
+
+That’s a wide range of viewers. To keep the message focused, we created a single persona representing the key stakeholders affected by the bill. Every decision about what to include, and what to leave out, was checked against that one person.
+
+{{< fig src="/images/Sox-07.png" alt="Swatches of the video’s palette: grays, purples, orange, yellows, greens, blues and soft pinks." caption="The pastel color palette." >}}
+
+For the look, I chose slightly saturated pastels to give the video a friendly, approachable tone while keeping it professional. The visual style uses bold, minimal vector shapes, which kept the content simple and focused on the product’s process and the story, not on decoration.
+
+{{< fig src="/images/Sox-01.png" alt="Flat vector assets: purple and yellow houses with trees, a road, water, cars and two people waving." caption="Vector illustration." size="full" >}}
+
+{{< gallery cols="2" caption="Vector assets, later animated in Adobe After Effects." >}}
+/images/Sox-05.jpg | Underwater illustration of fish swimming among plants in clear blue water.
+/images/Sox-04.jpg | Vector scenes from the video: an overhead road with cars, fish in a waterway, a dock and rolling green land.
+{{< /gallery >}}
+
+Animation illustrates the stormwater problem and how the product helps. Clear narration carries the key points, background music keeps viewers engaged, and on-screen text emphasizes the important details. FDEP’s branding ties it all to the regulation.
+
+{{< split src="/images/Sox-03.jpg" alt="A row of overhead illustrations showing a shoreline step by step as the product is installed." caption="A vector mockup of the product installation." side="left" >}}
+The script was written to make clear exactly how SEPRO’s product meets SB 7040’s requirements. Storyboarding made sure each moment of the video communicated its part of the message.
+
+Animations and infographics present the information clearly, a professional voiceover artist recorded the script, and music and sound effects support the educational tone.
+{{< /split >}}
+
+{{< fig src="/images/Sox-02.jpg" alt="Final frame of the video: a green map of Florida beside a small globe." caption="Final frame." size="full" >}}
+
+The video explained the product’s role in complying with SB 7040 and offered practical guidance on putting it to work. It drew more than 12,000 views and led to a 20% increase in product inquiries, and viewers praised its clarity and relevance.
+
+{{< video id="-bHI0-qgkEo" caption="The finished 60-second explainer." >}}

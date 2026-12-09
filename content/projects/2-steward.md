@@ -1,94 +1,102 @@
 ---
-title: ultimate applicator event
-description: Created the brand identity for the Stewards of Water
-date: 2023-11-11 08:01:35 +0300
-label:
-image: '/images/Cover_Stewards.jpg'
+title: "Ultimate Applicator Event"
+intro_bg: "#ec9024"   # background behind the title and (a)(b)(c); any hex colour, the text adjusts itself
+description: A new identity, event app and guidebook for SEPRO’s biggest gathering of aquatic professionals.
+index_title: "The Ultimate Applicator Event found its identity." # the sentence on the home page
+date: 2024-02-15 08:00:00 -0500
+image: '/images/STOW-Image-INSP.jpg'
+share_image: /images/share/2-steward.jpg   # link-preview picture (1200 x 630)
+image_alt: "Inspiration board of photos: kids kayaking, a lakeside dock, a gloved hand sampling pond water, a mountain over trees and a father and daughter fishing."
+cover_caption: "Inspiration board for the event identity."
+cover_full: true # show the whole cover, uncropped
+client: SEPRO · Stewards of Water
+role: Lead designer
+discipline: Event identity
+year: 2024
+brief:
+  challenge: "The Ultimate Applicator Event had grown for two decades without a cohesive identity or a single place for attendees to find what they needed. Newcomers could feel lost, and longtime guests deserved an experience that matched their loyalty."
+  approach: "We started by getting to know the people in the room, creating personas for first-timers and veterans. Their needs shaped bold illustrations of lakes and ponds, an accessible type system and a custom event app that kept every detail in one welcoming place."
+  outcome: "Registration reached a record before the doors even opened, 20% above the previous best. More importantly, the event finally had a voice that felt like its own."
+stats: # "by the numbers," shown at the very end in the green band
+  - value: "+20%"
+    label: "attendance over the most-attended event on record, before the doors opened"
+  - value: "+30%"
+    label: "average business growth for Stewards of Water since 2024"
 ---
 
-![Photo](/images/STOW-Image-INSP.png#wide)
+{{< fig src="/images/StewardSpace.jpg" alt="The Stewards of Water wordmark in serif type, with guides marking the space around it." caption="The Stewards of Water wordmark and its spacing." >}}
 
-##### the problem
-## In Need of an Identity. 
-The Ultimate Applicator Event is a critical, bi-yearly business operation for SEPRO's Stewards of Water program. It had seen big growth over two decades. However, it lacked a cohesive brand identity and engaging features to maximize the attendee experience.
+I led a rebranding initiative for the Ultimate Applicator Event, introducing a minimalist yet vibrant identity alongside an interactive event app and an internal guidebook for the team running it.
 
-## Collaborative Thinking
-Roughly ten months before the event, a meticulous planning process began. We held meetings every two weeks to brainstorm. We wanted to create a strong, unique voice for the Ultimate Applicator Event. It would set the event apart from other parts of SePRO's business. The main goal was to create a new brand identity. It would match SePRO's minimalist and simple brand, but also be a bit different. They also wanted to add interactive elements to boost attendee participation and excitement. Additionally, they wanted to establish a central hub for all event info and activities.
+The Ultimate Applicator Event is a critical, twice-yearly part of SEPRO’s Stewards of Water program, and it had grown substantially over two decades. What it lacked was a cohesive brand identity and the kind of engaging features that make the most of an attendee’s time.
 
-![Photo](/images/StewardSpace.png)
+The goal was a strong, distinct voice that set the event apart from the rest of SEPRO’s business: an identity in step with SEPRO’s minimal, simple brand, but with its own character. The team also wanted interactive moments to build participation and excitement, and one central hub for every event detail and activity.
 
-In the initial planning stages, understanding our audience was paramount. To do this, we developed user personas for two key kinds of attendees: first-timers and veterans of the Ultimate Applicator Event. The personas focused on aquatic professionals. They specialize in treating waterbodies for algae and weeds. They rely on SePRO products in their daily work. Through this process, we gained valuable insights into their needs and expectations. For instance, newcomers might need more about the event format and networking. Veterans might want advanced product training or industry updates.
+About ten months before the event, we started a detailed planning process, meeting every two weeks to brainstorm. Understanding the audience came first, so we developed personas for the two kinds of attendees: **first-timers** and **veterans**.
 
-In tandem with persona development, mood boards were created to visually explore the new brand identity. These boards incorporated stock imagery and color palettes that resonated with the target audience and desired messaging of the event. We combined user research with creative exploration. We did this to make sure the new branding would not only look good but also resonate with the aquatic professionals at the Ultimate Applicator Event.
+Both are aquatic professionals who treat waterbodies for algae and weeds and rely on SEPRO products every day, but they come with different needs. Newcomers want to understand the event format and get help networking. Veterans are looking for advanced product training and industry updates. Designing for both shaped everything that followed.
 
-![Photo](/images/STOW-Color.png)
-![Photo](/images/STOW-Study-01.png)
+Alongside the personas, I built mood boards to explore the identity visually, pulling imagery and color palettes that fit the audience and the message. Pairing research with creative exploration meant the new brand would do more than look good; it would resonate with the people in the room.
 
-![Photo](/images/STOW-Cover.jpg#wide)
+{{< gallery cols="2" caption="Color palette and the Cambria type family." >}}
+/images/STOW-Color.webp | Color palette of cerulean, cinnabar, carrot orange, powder blue, charcoal and eerie black, with photos of a boat, a heron at sunset and a kayaker.
+/images/STOW-Study-01.png | Type specimen for Cambria in regular, bold and italic.
+{{< /gallery >}}
 
-##### the process
-## Diverse and Simple
-We arrived at a solution that incorporated both brand alignment and event character. We chose minimalistic illustrations of lakes and ponds, utilizing bold shapes and vivid colors to create a visually distinct brand language. These illustrations showcased the beautiful work accomplished from the things learned from this event. The Cambria font was selected for its exceptional legibility across digital and print mediums. Additionally, Cambria's diverse family offered many options. They allowed for creative and engaging applications while staying accessible to all. This font is widely available which ensured that presentations and templates could match the new brand language across many users and operating systems. 
+The solution balanced brand alignment with the event’s own character. I chose minimal illustrations of lakes and ponds, with bold shapes and vivid color, to create a distinct visual language. They celebrate the results of the work attendees learn to do at the event.
 
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/STOW-Study-02.png loading="lazy">
-    <img src= /images/STOW-Study-03.png loading="lazy">
-    <img src= /images/STOW-Study-04.png loading="lazy">
-    <img src= /images/STOW-Study-05.png loading="lazy">
-    <img src= /images/STOW-Study-06.png loading="lazy">
-    <img src= /images/STOW-Study-07.png loading="lazy">
-    <img src= /images/STOW-Study-08.png loading="lazy">
-    <img src= /images/STOW-Study-09.png loading="lazy">
-    <img src= /images/STOW-Study-10.png loading="lazy">
-    <img src= /images/STOW-Study-11.png loading="lazy">
-  </div>
-</div>
+For type, I selected Cambria for its legibility in both digital and print. Its large family gave plenty of room for creative, engaging applications while staying accessible, and because it’s installed almost everywhere, anyone building a presentation or template could match the new brand across systems.
 
-![Photo](/images/whoova.jpg#wide)
+{{< fig src="/images/STOW-Cover.jpg" alt="The Stewards of Water identity on a notebook, water bottles, a lanyard badge and stickers, with a sunset and flying birds." caption="The identity on notebooks, water bottles, badges and stickers." size="full" >}}
 
-To improve the attendee experience, a custom event app was made with Whoova. This one-stop platform will empower attendees to manage their entire event experience. 
+{{< gallery cols="5" caption="Lake and pond illustrations, one for each product team." >}}
+/images/STOW-Study-02.png | Lake illustration with a heron silhouette and red sun, labeled Team Nautique.
+/images/STOW-Study-03.png | Lake illustration with clouds and a red sun behind pines, labeled Team Cutrine Plus.
+/images/STOW-Study-04.png | Lake illustration with a rising sun behind an island of pines, labeled Team ProcellaCOR.
+/images/STOW-Study-05.png | Lake illustration with a red sun over a pine shoreline, labeled Team EutroSORB.
+/images/STOW-Study-06.png | Lake illustration with a peach sky and pines on a point, labeled Team SeClear.
+/images/STOW-Study-07.png | Lake illustration with a large red sun and a kayaker, labeled Team Sonar Infinity.
+/images/STOW-Study-08.png | Lake illustration with clouds and flying birds, labeled Team Clearcast.
+/images/STOW-Study-09.png | Night lake illustration with stars and a fisherman in a boat, labeled Team Captain XTR.
+/images/STOW-Study-10.png | Night lake illustration with a full moon and a beaver, labeled Team SeSCRIPT.
+/images/STOW-Study-11.png | Night lake illustration with a crescent moon, labeled Team Aquashade.
+{{< /gallery >}}
 
-![Photo](/images/stowair.jpg)
+To improve the attendee experience, we built a custom event app on Whova: a one-stop platform where attendees can manage their entire event, from schedules and sessions to maps and messages.
 
-![Photo](/images/stickercover.jpg#wide)
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/stow1.jpg loading="lazy">
-    <img src= /images/stow2.jpg loading="lazy">
-    <img src= /images/stow3.jpg loading="lazy">
-    <img src= /images/stow4.jpg loading="lazy">
-    <img src= /images/stow5.jpg loading="lazy">
-    <img src= /images/stow6.jpg loading="lazy">
-  </div>
-</div>
+{{< fig src="/images/whoova.jpg" alt="Phone screens of the event app on Whova, held in a hand, showing the agenda and event details." caption="The custom event app, built on Whova." size="full" >}}
 
-![Photo](/images/tri.jpg)
+{{< fig src="/images/stowair.jpg" alt="A large airport screen reading The Stewards of Water Welcome, October 22nd to 25th 2024, as a traveler walks past." caption="A welcome display for arriving attendees." >}}
 
-##### results
-## An Identity of Excitment
-As of the writing of this case study, August, the event has not started but we have received great excitement in the teasers we have revealed and attendance for the event currently stands at a 20% increase from the previously most attended event. The team is excited for October and I look forward to following up here with user comments and thoughts come October. 
+The identity carried through every printed piece too: stickers, collateral and a trifold agenda, all speaking the same visual language.
 
+{{< fig src="/images/stickercover.jpg" alt="A pile of glossy product badge stickers in teal, orange and navy." caption="Sticker sheet." size="full" >}}
 
-![Photo](/images/internal.jpg#wide)
-<div class="page__gallery__wrapper">
-  <div class="page__gallery__images">
-    <img src= /images/gb1.png loading="lazy">
-    <img src= /images/gb2.png loading="lazy">
-    <img src= /images/gb3.png loading="lazy">
-    <img src= /images/gb4.png loading="lazy">
-    <img src= /images/gb5.png loading="lazy">
-    <img src= /images/gb6.png loading="lazy">
-    <img src= /images/gb7.png loading="lazy">
-    <img src= /images/gb8.png loading="lazy">
-    <img src= /images/gb9.png loading="lazy">
-  </div>
-  <em> Samples from the Internal Guidebook, this book consisted of any and all information necessary for this week long event.</em>
-</div>
+{{< gallery cols="3" caption="Badges made for each product team." >}}
+/images/stow1.jpg | Badges for Stewards of Water, Cutrine Plus and ProcellaCOR.
+/images/stow2.jpg | Badges for EutroSORB, Captain XTR and Nautique.
+/images/stow3.jpg | Badges for SeClear, Clearcast and Algae Corner.
+/images/stow4.jpg | Badges for SeSCRIPT, Aquashade and Sonar Infinity.
+/images/stow5.jpg | Badges for Ultimate Applicator 7, Watermasters Academy and Nautique.
+/images/stow6.jpg | Badges for Captain XTR, Clearcast and Sonar Genesis.
+{{< /gallery >}}
 
----
+{{< fig src="/images/tri.jpg" alt="The trifold agenda, folded and open, with a heron silhouette on the cover." caption="Trifold agenda." >}}
 
-##### continue to next case study
-As part of a cross-functional team, I helped lead the creation of a full-service lab kit experience—from positioning and messaging to design, collateral, and ecommerce. See how we turned a complex diagnostic product into a co-branded, customer-ready subscription system that makes science feel simple, clear, and actionable.
+When I first wrote this case study in August, the event hadn’t started yet, but the teasers we’d revealed were already generating real excitement, and attendance stood 20% above the most-attended event on record.
 
-<a href="https://keilub.com/projects/13-bundle/">brand. bundle. deliver.</a>
+Behind the scenes, I also designed the internal guidebook: everything the team needed to run a week-long event, in one place.
+
+{{< fig src="/images/internal.jpg" alt="Two spiral-bound internal guidebooks for the Stewards of Water training seminar." caption="The internal guidebook." size="full" >}}
+
+{{< gallery cols="3" caption="Pages from the internal guidebook." >}}
+/images/gb1.jpg | Guidebook table of contents, with a QR code to download the event app.
+/images/gb2.jpg | Guidebook event timeline for each day of the event.
+/images/gb3.jpg | Guidebook page of what staff need to know before they go.
+/images/gb4.jpg | Guidebook page of the weekly agenda.
+/images/gb5.jpg | Guidebook page with directions and a map to the SEPRO Research and Technology Campus.
+/images/gb6.jpg | Guidebook page with the day-one team schedule table.
+/images/gb7.jpg | Guidebook page with the skills station map of the campus.
+/images/gb8.jpg | Guidebook page with the day-two team schedule.
+/images/gb9.jpg | Guidebook page on the day-two stakeholder panel presentations.
+{{< /gallery >}}

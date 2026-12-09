@@ -1,0 +1,20 @@
+{{/* A numbered set of images in columns. One image per line inside, with an optional
+     description for screen readers after a | (always worth adding):
+     {{< gallery cols="3" caption="What these show" size="wide" >}}
+     /images/a.jpg | What image a shows
+     /images/b.jpg | What image b shows
+     {{< /gallery >}}
+     row="true" lines the images up in one row at the same height, whatever their shapes
+     (on phones, wide images take a full row and tall ones pair up). */}}
+{{ $cols := .Get "cols" | default "2" }}
+{{ $size := .Get "size" | default "wide" }}
+{{ $row := eq (.Get "row") "true" }}
+<figure class="fig gallery fig--{{ $size }}{{ if $row }} gallery--row{{ end }}" style="--cols: {{ $cols }}">
+  <div class="gallery__grid">
+    {{ range split (trim .Inner " \n\r\t") "\n" }}{{ $parts := split . "|" }}{{ $src := trim (index $parts 0) " \r\t" }}{{ if $src }}
+    {{ $alt := "" }}{{ if gt (len $parts) 1 }}{{ $alt = trim (index $parts 1) " \r\t" }}{{ end }}
+    {{ $ratio := 1.0 }}{{ $file := printf "static%s" $src }}{{ if and $row (fileExists $file) }}{{ with imageConfig $file }}{{ $ratio = div (float .Width) .Height }}{{ end }}{{ end }}
+    <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy"{{ if $row }} class="{{ if gt $ratio 1.0 }}is-wide{{ else }}is-tall{{ end }}" style="flex-grow: {{ $ratio }}"{{ end }}>{{ end }}{{ end }}
+  </div>
+  <figcaption>{{ .Get "caption" | markdownify }}</figcaption>
+</figure>

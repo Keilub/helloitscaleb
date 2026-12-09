@@ -1,0 +1,14 @@
+{{/* One job on the About page.
+     {{< role title="Designer & Marketing Lead" org="SEPRO" when="Jan 2024 – present" >}}
+     Markdown text and bullets.
+     {{< /role >}}  */}}
+<section class="role">
+  <div class="role__when">
+    <p class="role__org">{{ .Get "org" }}</p>
+    <p class="role__dates">{{ .Get "when" }}</p>
+  </div>
+  <div class="role__body">
+    <h3 class="role__title">{{ .Get "title" }}</h3>
+    {{ .Page.RenderString (dict "display" "block") (trim .Inner "\n") }}
+  </div>
+</section>

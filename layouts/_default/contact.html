@@ -1,59 +1,67 @@
 {{ define "main" }}
+{{/* Say hey: a Netlify Forms contact form (no outside service). Spam protection, in layers:
+     Netlify's built-in Akismet filtering, a hidden honeypot field, and in assets/js/contact.js a
+     time trap (too-fast submissions are ignored) plus a limit on links. Turn on form detection
+     and email notifications in the Netlify dashboard — see README. */}}
+<article class="contact-page">
+  <header class="study__head">
+    <h1 class="study__title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="study__lede">{{ . }}</p>{{ end }}
+  </header>
 
-<div class="container">
+  <div class="contact-grid">
+    <form class="contact-form" name="contact" method="POST" action="/thanks/"
+          data-netlify="true" netlify-honeypot="company_website" novalidate>
+      <input type="hidden" name="form-name" value="contact">
 
-  <div class="page-head">
-    <h1 class="page-title">{{ .Title }}</h1>
-    {{ if .Description }}
-      <p class="page-description">{{ .Description }}</p>
-    {{ end }}
-  </div>
+      {{/* Honeypot: hidden from people and screen readers; bots that fill it are rejected */}}
+      <p class="contact-form__trap" aria-hidden="true">
+        <label>Leave this empty <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label>
+      </p>
 
-  <!-- begin page -->
-  <article class="page">
-  
-    {{ if .Params.image }}
-    <div class="page-image">
-      <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
-    </div>
-    {{ end }}
+      <div class="contact-form__fields">
+      <label class="contact-form__field">
+        <span class="contact-form__label">your name</span>
+        <input type="text" name="name" autocomplete="name" required maxlength="120">
+      </label>
+      <label class="contact-form__field">
+        <span class="contact-form__label">your email</span>
+        <input type="email" name="email" autocomplete="email" required maxlength="200">
+      </label>
+      <label class="contact-form__field">
+        <span class="contact-form__label">what’s on your mind?</span>
+        <textarea name="message" rows="7" required minlength="10" maxlength="5000"></textarea>
+      </label>
 
-    <form
-  action="https://formspree.io/f/xkndplzz"
-  method="POST"
->
-  
-    <div class="page__content">
-      <div class="form-box">
-        <div class="contact-head">
-          {{ if .Content }}
-            <div class="contact-description">{{ .Content }}</div>
-          {{ end }}
-        </div>
-        <form class="form" action="{{ if .Site.Params.contact.contact__email }}https://formspree.io/f/{{.Site.Params.contact.contact__email}}{{ else }}#{{ end }}" method="POST">
-          <div class="form__group">
-            <label class="form__label screen-reader-text" for="form-name">Name</label>
-            <input class="form__input" id="form-name" type="text" name="name" placeholder="Your name..." required>
-          </div>
-          <div class="form__group">
-            <label class="form__label screen-reader-text" for="form-email">Email</label>
-            <input class="form__input" id="form-email" type="email" name="_replyto" placeholder="Your email..." required>
-          </div>
-          <div class="form__group">
-            <label class="form__label screen-reader-text" for="form-text">Message</label>
-            <textarea class="form__input" id="form-text" name="text" rows="7" placeholder="Your message..." required></textarea>
-          </div>
-          <div class="form__group form__group-button">
-            <button class="button button--big" type="submit">hey!</button>
-          </div>
-        </form>
+      <input type="hidden" name="elapsed" value="">
+      <button class="contact-form__send" type="submit">send it <span aria-hidden="true">→</span></button>
       </div>
-    </div>
-  
-  </article>
-  <!-- end page -->
 
-</div>
+      <p class="contact-form__status" role="status" aria-live="polite"></p>
 
+      {{/* Shown in place of the form once a message is sent */}}
+      <div class="contact-form__done" hidden tabindex="-1">
+        <p class="contact-form__done-title">Message sent. Thank you!</p>
+        <p>Thanks for reaching out. I’ll get back to you soon.</p>
+        <button type="button" class="contact-form__again">Send another message</button>
+      </div>
+    </form>
 
+    <aside class="contact-aside">
+      {{ range .Params.kind_words }}
+      <blockquote class="kind__quote">
+        <p>“{{ .text }}”</p>
+        {{ with .by }}<footer>{{ . }}</footer>{{ end }}
+      </blockquote>
+      {{ end }}
+      <dl class="contact-aside__more">
+        <div><dt>elsewhere</dt><dd><a href="https://www.linkedin.com/in/caleballen92" rel="me noopener" target="_blank">LinkedIn</a></dd></div>
+        <div><dt>writing</dt><dd><a href="https://calebmallen.com">calebmallen.com</a></dd></div>
+        <div><dt>résumé</dt><dd><a href="/files/CalebAllen_Portfolio.pdf">Download PDF</a></dd></div>
+      </dl>
+    </aside>
+  </div>
+</article>
+{{ $contact := resources.Get "js/contact.js" }}
+<script src="{{ ($contact | minify | fingerprint).RelPermalink }}" defer></script>
 {{ end }}

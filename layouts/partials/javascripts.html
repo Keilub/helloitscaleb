@@ -1,10 +1,14 @@
+{{/* Always serve the minified, fingerprinted scripts. (The old `.Site.IsServer` check was removed
+     in newer Hugo; this works the same on Netlify's Hugo 0.115 and on current releases.) */}}
 {{ $script := resources.Get "js/scripts.js" }}
 {{ $commonJs := resources.Get "js/common.js" }}
-
-{{ if .Site.IsServer }}
-<script src="{{ $script.Permalink }}"></script>
-<script src="{{ $commonJs.Permalink }}"></script>
-{{ else }}
 <script src="{{ ($script | minify | fingerprint).RelPermalink }}"></script>
 <script src="{{ ($commonJs | minify | fingerprint).RelPermalink }}"></script>
-{{ end }}
+{{ $topbar := resources.Get "js/topbar.js" }}
+<script src="{{ ($topbar | minify | fingerprint).RelPermalink }}"></script>
+{{ $orphans := resources.Get "js/orphans.js" }}
+<script src="{{ ($orphans | minify | fingerprint).RelPermalink }}"></script>
+{{ $menu := resources.Get "js/menu.js" }}
+<script src="{{ ($menu | minify | fingerprint).RelPermalink }}"></script>
+{{ $hero := resources.Get "js/hero.js" }}
+<script src="{{ ($hero | minify | fingerprint).RelPermalink }}"></script>

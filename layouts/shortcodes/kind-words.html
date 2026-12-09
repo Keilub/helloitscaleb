@@ -1,0 +1,13 @@
+{{/* Shows this study's quotes (kind_words in the front matter).
+     {{< kind-words >}}  The same quotes are collected on the kind words page. */}}
+{{ range .Page.Params.kind_words }}
+<section class="block block--none kind">
+  <div class="block__inner block__inner--1">
+    <p class="block__label">kind words</p>
+    <blockquote class="kind__quote">
+      <p>“{{ .text }}”</p>
+      {{ with .by }}<footer>{{ . }}</footer>{{ end }}
+    </blockquote>
+  </div>
+</section>
+{{ end }}

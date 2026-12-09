@@ -1,0 +1,5 @@
+{{/* client, role, discipline and year stay in each post’s front matter (discipline feeds the home page tags) but are not shown on the page */}}
+<header class="study__head">
+  <h1 class="study__title">{{ .Title }}</h1>
+  {{ with .Description }}<p class="study__lede">{{ . }}</p>{{ end }}
+</header>

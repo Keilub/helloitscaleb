@@ -1,0 +1,8 @@
+{{/* Change the page background from this point to the end of the story.
+     {{< background color="#000000" >}}
+     Put it on its own line just before the image or paragraph where the new colour should begin.
+     Placed right before a full-width image, the colour starts at the image's top edge, so the image is the seam.
+     The text after it turns dark or white automatically to stay readable (text="light" or "dark" overrides). */}}
+{{ $c := .Get "color" | default "#000000" }}
+{{ $tone := .Get "text" | default (partial "text-tone.html" $c) }}
+<div class="study-shift study-shift--{{ $tone }}-text" style="--shift-bg: {{ $c | safeCSS }}" aria-hidden="true"></div>

@@ -1,0 +1,8 @@
+{{/* A numbered YouTube video.
+     {{< video id="-bHI0-qgkEo" caption="..." >}}  */}}
+<figure class="fig fig--wide video">
+  <div class="video__frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ .Get "id" }}?rel=0" title="{{ .Get "caption" | default "Video" }}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <figcaption>{{ .Get "caption" | markdownify }}</figcaption>
+</figure>

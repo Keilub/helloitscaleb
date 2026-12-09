@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{/* Maple and Sushi: built like the About page. A light statement on the left,
+     a quiet column of facts on the right, and their photos below. */}}
+<article class="about-simple about-simple--pet">
+  <div class="about-simple__statement">
+    {{ .Content }}
+  </div>
+
+  <aside class="about-simple__side">
+    {{ range .Params.facts }}
+    <section>
+      <h2>{{ .title }}</h2>
+      <ul>{{ range .items }}<li>{{ if reflect.IsMap . }}<a href="{{ .url }}">{{ .label }}</a>{{ else }}{{ . }}{{ end }}</li>{{ end }}</ul>
+    </section>
+    {{ end }}
+  </aside>
+
+  {{ with .Params.photos }}
+  <div class="about-simple__photos">
+    {{ range . }}{{ $p := split . "|" }}<img src="{{ trim (index $p 0) " " | absURL }}" alt="{{ if gt (len $p) 1 }}{{ trim (index $p 1) " " }}{{ else }}{{ $.Title }}{{ end }}" loading="lazy">{{ end }}
+  </div>
+  {{ end }}
+</article>
+{{ end }}

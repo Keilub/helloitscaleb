@@ -1,0 +1,13 @@
+{{/* Text beside a numbered image.
+     {{< split src="/images/x.jpg" alt="What the image shows" caption="..." side="right" >}}
+     Markdown text here.
+     {{< /split >}}
+     side: which side the image sits on (left | right). */}}
+{{ $side := .Get "side" | default "right" }}
+<section class="split split--img-{{ $side }}">
+  <div class="split__text">{{ .Page.RenderString (dict "display" "block") (trim .Inner "\n") }}</div>
+  <figure class="fig split__fig">
+    <img src="{{ .Get "src" }}" alt="{{ .Get "alt" | default (.Get "caption") }}" loading="lazy">
+    <figcaption>{{ .Get "caption" | markdownify }}</figcaption>
+  </figure>
+</section>

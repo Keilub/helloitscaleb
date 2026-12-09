@@ -1,36 +1,81 @@
 {{ define "main" }}
+{{/* Each case study reads as its own study: title, details, cover, the (a)(b)(c) brief, an image, then the story
+     built from the fig / gallery / split / block shortcodes in the content. */}}
+{{ $projects := where .Site.RegularPages "Section" "projects" }}
+{{ $idx := 0 }}
+{{ range $i, $p := $projects }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $idx = $i }}{{ end }}{{ end }}
+{{ $next := index $projects (mod (add $idx 1) (len $projects)) }}
 
-<!-- begin page -->
+{{/* fig_color / fig_color_dark: this post's [fig.] caption colour on light and on dark backgrounds (otherwise the site green) */}}
+<article class="study"{{ if or .Params.fig_color .Params.fig_color_dark }} style="{{ with .Params.fig_color }}--fig-light: {{ . }}; --fig-color: {{ . }};{{ end }}{{ with .Params.fig_color_dark }} --fig-dark: {{ . }};{{ end }}"{{ end }}>
 
-<article class="page container">
+  {{/* Opening: a full-width cover photo first, unless photo_header: false (then the intro panel opens the page
+       and the cover follows the brief). The intro panel holds the title, subtitle and (a)(b)(c) brief on a
+       background colour: intro_bg (default #ebebeb). The text turns dark or white to stay readable. */}}
+  {{ $photoFirst := ne .Params.photo_header false }}
+  {{ $bg := .Params.intro_bg | default "#ebebeb" }}
+  {{/* intro_text: "light" or "dark" overrides the automatic choice */}}
+  {{ $tone := .Params.intro_text | default (partial "text-tone.html" $bg) }}
 
-  <div class="page-head">
-    <h1 class="page-title">{{ .Title }}</h1>
-    {{ if .Description }}
-      <p class="page-description">{{ .Description }}</p>
+  {{/* Photo first: the cover holds in place while the colour panel, then the story, roll up over it
+       (assets/js/hero.js lets a cover taller than the screen show its bottom edge before it holds). */}}
+  {{ if $photoFirst }}{{ with .Params.image }}
+  {{/* cover_full: true shows the whole cover image instead of cropping it to fit */}}
+  <figure class="fig fig--full fig--hero{{ if $.Params.cover_full }} fig--hero-full{{ end }}">
+    {{ with $.Params.video }}
+    {{/* video: a silent loop with no controls, like a GIF; the cover image is its still frame */}}
+    <video src="{{ . | absURL }}" poster="{{ $.Params.image | absURL }}" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="{{ $.Params.image_alt | default $.Title }}" aria-describedby="cover-caption"></video>
+    {{ else }}
+    <img src="{{ $.Params.image | absURL }}" alt="{{ $.Params.image_alt | default $.Title }}" aria-describedby="cover-caption" fetchpriority="high">
     {{ end }}
-    {{ if .Params.label }}
-      <span class="page-label">{{ .Params.label }}</span>
-    {{ end }}
-  </div>
-
-  {{ if .Params.image }}
-    <div class="page-image">
-      <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+  </figure>
+  {{ end }}{{ end }}
+  {{/* The panel starts right where the cover photo ends, so the cover's [fig.] caption sits inside it. */}}
+  <section class="study__intro study__intro--{{ $tone }}-text{{ if $photoFirst }} study__intro--photo{{ else }} study__intro--top{{ end }}" style="--intro-bg: {{ $bg | safeCSS }}">
+    <div class="study__intro-panel">
+      {{ if $photoFirst }}{{ with .Params.image }}
+      <p class="study__cover-caption" id="cover-caption">{{ $.Params.cover_caption | default $.Title }}</p>
+      {{ end }}{{ end }}
+      {{ partial "study-head.html" . }}
+      {{ with .Params.brief }}
+      <div class="study__brief block__inner--3">
+        {{ with .challenge }}<div><p class="block__label">(a)</p><p>{{ . | markdownify }}</p></div>{{ end }}
+        {{ with .approach }}<div><p class="block__label">(b)</p><p>{{ . | markdownify }}</p></div>{{ end }}
+        {{ with .outcome }}<div><p class="block__label">(c)</p><p>{{ . | markdownify }}</p></div>{{ end }}
+      </div>
+      {{ end }}
     </div>
-  {{ end }}
+  </section>
 
-  <div class="page__content">
-    {{ if .Params.toc }}
-    <div class="table-of-contents">
-      <h2 class="table-of-contents__title">Table of Contents</h2>
-      {{ .TableOfContents }}
-    </div>
-    {{ end }}
+  {{/* Never go straight from the brief into text: posts without a photo header show their cover here.
+       (Photo-header posts start their content with a figure instead.) */}}
+  {{ if not $photoFirst }}{{ with .Params.image }}
+  <figure class="fig fig--wide study__opener">
+    <img src="{{ . | absURL }}" alt="{{ $.Params.image_alt | default $.Title }}" loading="lazy">
+    <figcaption>{{ $.Params.cover_caption | default $.Title }}</figcaption>
+  </figure>
+  {{ end }}{{ end }}
+
+  {{/* A {{< background >}} in the story recolours the page from that point down (see layouts/shortcodes/background.html) */}}
+  {{ $shift := in .Content "study-shift" }}
+  <div class="study__body{{ if $shift }} study__body--shift{{ end }}">
     {{ .Content }}
   </div>
 
 </article>
-<!-- end page -->
 
+{{/* The closing band, in the site green: "by the numbers" (from the post's `stats`) and the lead-in to the next study */}}
+{{/* end_bg: a different colour for this band on one post (the text adjusts itself; end_text: "light" or "dark" overrides) */}}
+{{ $endBg := .Params.end_bg }}
+<section class="study-end{{ if not .Params.stats }} study-end--plain{{ end }}{{ if $shift }} study-end--flush{{ end }}{{ with $endBg }} study-end--custom study-end--{{ $.Params.end_text | default (partial "text-tone.html" .) }}-text{{ end }}"{{ with $endBg }} style="--end-bg: {{ . | safeCSS }}"{{ end }}>
+  {{ with .Params.stats }}
+  <ul class="stats stats--end">
+    {{ range . }}<li><span class="stats__value">{{ .value }}</span><span class="stats__label">{{ .label }}</span></li>{{ end }}
+  </ul>
+  {{ end }}
+  <a class="study-next" href="{{ $next.RelPermalink }}">
+    <span class="study-next__label">next study</span>
+    <span class="study-next__title">{{ $next.Title }} <span aria-hidden="true">→</span></span>
+  </a>
+</section>
 {{ end }}

@@ -1,0 +1,16 @@
+{{/* A numbered figure.
+     {{< fig src="/images/x.jpg" alt="What the image shows" caption="What this shows" size="wide" >}}
+     size: text (same width as the words) | wide (default) | full (edge to edge)
+     A looping video instead of a photo (silent, no buttons, repeats forever like a GIF):
+     {{< fig video="/images/x.mp4" src="/images/x-first-frame.jpg" alt="..." caption="..." >}}
+     src is the still shown while it loads, and to visitors who turn on "reduce motion".
+     round="true" gives the image soft rounded corners (best with size text or wide). */}}
+{{ $size := .Get "size" | default "wide" }}
+<figure class="fig fig--{{ $size }}{{ if eq (.Get "round") "true" }} fig--round{{ end }}">
+  {{ with .Get "video" }}
+  <video class="fig__loop" src="{{ . }}" poster="{{ $.Get "src" }}" autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback aria-label="{{ $.Get "alt" | default ($.Get "caption") }}"></video>
+  {{ else }}
+  <img src="{{ .Get "src" }}" alt="{{ .Get "alt" | default (.Get "caption") }}" loading="lazy">
+  {{ end }}
+  <figcaption>{{ .Get "caption" | markdownify }}</figcaption>
+</figure>

@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{/* Kind Words, built like the About page: the intro and every quote on the left
+     (from kind_words in each case study, About and Say Hey, plus any `extra` here),
+     and a quiet column on the right listing where they come from. */}}
+{{ $sources := where .Site.RegularPages "Params.kind_words" "!=" nil }}
+<article class="about-simple kind-simple">
+  <div class="about-simple__statement">
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+
+    <ol class="kind-simple__list">
+      {{ range $sources }}
+        {{ $p := . }}
+        {{ range .Params.kind_words }}
+        <li>
+          <blockquote class="kind__quote">
+            <p>“{{ .text }}”</p>
+            {{ with .by }}<footer>{{ . }}</footer>{{ end }}
+          </blockquote>
+          {{ if eq $p.Section "projects" }}<a class="kind-simple__from" href="{{ $p.RelPermalink }}">from {{ $p.Title }}</a>{{ end }}
+        </li>
+        {{ end }}
+      {{ end }}
+      {{ range .Params.extra }}
+        <li>
+          <blockquote class="kind__quote">
+            <p>“{{ .text }}”</p>
+            {{ with .by }}<footer>{{ . }}</footer>{{ end }}
+          </blockquote>
+        </li>
+      {{ end }}
+    </ol>
+  </div>
+
+  <aside class="about-simple__side">
+    <section>
+      <h2>From the studies</h2>
+      <ul>{{ range $sources }}{{ if eq .Section "projects" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
+    </section>
+    <section>
+      <h2>More</h2>
+      <ul>
+        <li><a href="/about/">About</a></li>
+      </ul>
+    </section>
+  </aside>
+</article>
+{{ end }}

@@ -1,0 +1,10 @@
+{{/* Big numbers in a black block. One "value | label" per line.
+     {{< stats >}}
+     +37% | sales over the previous year
+     {{< /stats >}}  */}}
+<section class="block block--{{ .Get "color" | default "none" }}">
+  <ul class="stats">
+    {{ range split (trim .Inner " \n\r\t") "\n" }}{{ $p := split . "|" }}{{ if ge (len $p) 2 }}
+    <li><span class="stats__value">{{ trim (index $p 0) " \t" }}</span><span class="stats__label">{{ trim (index $p 1) " \t\r" }}</span></li>{{ end }}{{ end }}
+  </ul>
+</section>

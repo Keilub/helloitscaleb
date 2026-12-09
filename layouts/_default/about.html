@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{/* About: one large statement on the left (the page content) and a quiet column of
+     short lists on the right (experience, education, focus, elsewhere, contact from the front matter). */}}
+<article class="about-simple">
+  <div class="about-simple__statement">
+    {{ .Content }}
+  </div>
+
+  <aside class="about-simple__side">
+    {{ with .Params.photo }}
+    <img class="about-simple__photo" src="{{ . | absURL }}" alt="{{ $.Params.photo_alt | default "Caleb Allen" }}">
+    {{ end }}
+    {{ with .Params.experience }}
+    <section><h2>Experience</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></section>
+    {{ end }}
+    {{ with .Params.education }}
+    <section><h2>Education</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></section>
+    {{ end }}
+    {{ with .Params.focus }}
+    <section><h2>Focus</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></section>
+    {{ end }}
+    {{ with .Params.elsewhere }}
+    <section><h2>Seen elsewhere</h2><ul>{{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}</ul></section>
+    {{ end }}
+    {{ with .Params.contact }}
+    <section class="about-simple__contact"><h2>Contact</h2><ul>{{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}</ul></section>
+    {{ end }}
+  </aside>
+</article>
+{{ end }}
